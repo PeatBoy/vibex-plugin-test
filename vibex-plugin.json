@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "vibex-plugin.v1",
+  "id": "local.test",
+  "slug": "test",
+  "name": "Neon Aurora 极光霓虹",
+  "version": "0.2.0",
+  "minVibexVersion": "0.2.0",
+  "publisher": "local",
+  "license": "MIT",
+  "description": "赛博极光双模式炫酷主题：霓虹流光边框、动态极光氛围特效、深空/全息双模式 SVG 壁纸与全 5 个槽位 HUD 装饰元素。",
+  "category": "theme",
+  "tags": ["cyberpunk", "neon", "aurora", "effects", "dark", "light"],
+  "contributes": {
+    "themes": [
+      {
+        "path": "themes/test.json",
+        "wallpaper": {
+          "light": "assets/wallpaper-light.svg",
+          "dark": "assets/wallpaper-dark.svg",
+          "fit": "cover",
+          "defaultOpacity": 0.65,
+          "dimPercent": 12,
+          "blurPercent": 0
+        },
+        "decorations": [
+          {
+            "slot": "composer_top_left",
+            "asset": "assets/deco-composer-left.svg",
+            "width": 44,
+            "height": 44,
+            "offsetX": -4,
+            "offsetY": -4,
+            "opacity": 0.92
+          },
+          {
+            "slot": "composer_top_right",
+            "asset": "assets/deco-composer-right.svg",
+            "width": 44,
+            "height": 44,
+            "offsetX": 4,
+            "offsetY": -4,
+            "opacity": 0.92
+          },
+          {
+            "slot": "composer_top_edge",
+            "asset": "assets/deco-composer-edge.svg",
+            "width": 260,
+            "height": 14,
+            "offsetX": 0,
+            "offsetY": -7,
+            "opacity": 0.95
+          },
+          {
+            "slot": "sidebar_footer",
+            "asset": "assets/deco-sidebar-footer.svg",
+            "width": 168,
+            "height": 44,
+            "offsetX": 0,
+            "offsetY": 0,
+            "opacity": 0.85
+          },
+          {
+            "slot": "window_top_right",
+            "asset": "assets/deco-window-top-right.svg",
+            "width": 52,
+            "height": 52,
+            "offsetX": -8,
+            "offsetY": 4,
+            "opacity": 0.82
+          }
+        ],
+        "effects": {
+          "composerBorder": {
+            "kind": "glow",
+            "colors": ["#00f5ff", "#a855f7", "#ec4899", "#38bdf8"],
+            "intensity": 0.95,
+            "animated": true
+          },
+          "ambient": {
+            "kind": "aurora",
+            "colors": ["#00f5ff", "#8b5cf6", "#ec4899", "#22d3ee"],
+            "density": 0.8,
+            "speed": 1.1,
+            "opacity": 0.45
+          }
+        }
+      }
+    ]
+  },
+  "capabilities": {
+    "theme": [
+      "provide"
+    ]
+  }
+}
